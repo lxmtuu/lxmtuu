@@ -66,10 +66,6 @@ or around making the machine do the boring part.
     <td align="left">🤝 &nbsp;<b>Open to</b></td>
     <td align="left">Open-source collaboration, real-world projects</td>
   </tr>
-  <tr>
-    <td align="left">🏆 &nbsp;<b>GitHub</b></td>
-    <td align="left">Quickdraw · Pair Extraordinaire · Pull Shark ×2 · YOLO · Developer Program</td>
-  </tr>
 </table>
 
 <br/>
@@ -93,177 +89,79 @@ or around making the machine do the boring part.
 <p align="center"><img src="./assets/divider.png" alt="" width="55%"/></p>
 
 <!-- ========================================================================
-     PROJECTS — images carry the weight, text is quiet
+     PROJECTS — one flagship + four focused cards
      ======================================================================== -->
 
 ## 🚀 Selected work
 
-<sub>A few things I am happy with — the rest lives <a href="https://github.com/lxmtuu?tab=repositories">on GitHub</a>.</sub>
+<sub>Five projects that best represent my work across AI tooling, desktop software, full-stack products, and music technology.</sub>
 
 <br/><br/>
 
-<!-- ── flagship tier: Forge · Mimi ───────────────────────────────────── -->
 <table>
   <tr>
-    <td colspan="2" align="center">
-      <img src="./assets/divider.png" alt="" width="100%"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="46%" valign="middle">
       <a href="https://github.com/lxmtuu/Forge-Agent">
         <img src="./assets/project-forge.jpg" alt="Forge-Agent — self-hosted AI coding workspace" width="100%"/>
       </a>
-      <br/><br/>
-      <b>Forge-Agent</b> &nbsp;<sub>· self-hosted AI coding workspace</sub>
-      <br/>
-      <sub>Web, terminal and CLI on one local engine — read &amp; edit code,<br/>run tools, compare models, keep your workspace</sub>
-      <br/><br/>
-      <sub><code>Python</code> <code>React</code> <code>TypeScript</code> <code>OpenRouter</code> <code>MCP</code></sub>
-      <br/><br/>
-      <a href="https://github.com/lxmtuu/Forge-Agent/releases/latest">↓ Download v0.38.0</a> &nbsp;·&nbsp;
-      <a href="https://github.com/lxmtuu/Forge-Agent">Source</a>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="54%" valign="middle">
+      <h3>Forge-Agent</h3>
+      <p>A self-hosted AI coding workspace with Web, terminal, and CLI interfaces. Read and edit code, run tools, compare models, and work with multiple providers.</p>
+      <p><code>Python</code> · <code>React</code> · <code>TypeScript</code> · <code>MCP</code></p>
+      <p><a href="https://github.com/lxmtuu/Forge-Agent/releases/latest">Latest release</a> · <a href="https://github.com/lxmtuu/Forge-Agent">Source</a></p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/lxmtuu/Mimi">
         <img src="./assets/project-mimi.jpg" alt="Mimi — music player for Windows" width="100%"/>
       </a>
-      <br/><br/>
-      <b>Mimi</b> &nbsp;<sub>· music player for Windows</sub>
-      <br/>
-      <sub>Offline-first · word-by-word lyrics · fullscreen Stage<br/>No account, no telemetry</sub>
-      <br/><br/>
-      <sub><code>C#</code> <code>.NET 8</code> <code>WPF</code> <code>NAudio</code></sub>
-      <br/><br/>
-      <a href="https://github.com/lxmtuu/Mimi/releases/latest">↓ Download v0.7.0</a> &nbsp;·&nbsp;
-      <a href="https://github.com/lxmtuu/Mimi">Source</a>
+      <h3>Mimi</h3>
+      <p>Offline-first Windows music player with word-by-word lyrics and a fullscreen Stage. No account, no telemetry.</p>
+      <p><code>C#</code> · <code>.NET 8</code> · <code>WPF</code> · <code>NAudio</code></p>
+      <p><a href="https://github.com/lxmtuu/Mimi/releases/latest">Latest release</a> · <a href="https://github.com/lxmtuu/Mimi">Source</a></p>
     </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- ── desktop & fullstack tier ─────────────────────────────────────── -->
-<table>
-  <tr>
-    <td colspan="3" align="center">
-      <img src="./assets/divider.png" alt="" width="100%"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" align="center" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/lxmtuu/PianoPath">
         <img src="./assets/project-keyflow.jpg" alt="KeyFlow — piano performance and concert VFX" width="100%"/>
       </a>
-      <br/><br/>
-      <b>KeyFlow</b>
-      <br/>
-      <sub>Piano performance &amp; concert VFX — real-time note rendering, Direct3D 11 shaders</sub>
-      <br/><br/>
-      <sub><code>C#</code> <code>.NET 10</code> <code>WPF</code> <code>HLSL</code></sub>
-      <br/><br/>
-      <a href="http://ymkeyflow.online/">Website</a> &nbsp;·&nbsp;
-      <a href="https://github.com/lxmtuu/KeyFlow/releases/latest">↓ v2.2.0</a> &nbsp;·&nbsp;
-      <a href="https://github.com/lxmtuu/PianoPath">Source</a>
+      <h3>KeyFlow</h3>
+      <p>Piano performance and concert VFX studio with real-time MIDI rendering on a Direct3D 11 graphics engine.</p>
+      <p><code>C#</code> · <code>.NET 10</code> · <code>WPF</code> · <code>HLSL</code></p>
+      <p><a href="https://github.com/lxmtuu/PianoPath">Source (PianoPath)</a> · <a href="https://github.com/lxmtuu/KeyFlow/releases/latest">Releases</a> · <a href="http://ymkeyflow.online/">Website</a></p>
     </td>
-    <td width="33%" align="center" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/lxmtuu/shopvn-ecommerce-fullstack">
-        <img src="./assets/project-shopvn.jpg" alt="ShopVN — fullstack e-commerce" width="100%"/>
+        <img src="./assets/project-shopvn.jpg" alt="ShopVN — full-stack e-commerce" width="100%"/>
       </a>
-      <br/><br/>
-      <b>ShopVN</b>
-      <br/>
-      <sub>Fullstack e-commerce with automated VietQR reconciliation</sub>
-      <br/><br/>
-      <sub><code>Next.js 15</code> <code>Express 5</code> <code>PostgreSQL</code></sub>
-      <br/><br/>
-      <a href="https://shopvn-demo-seven.vercel.app">Demo</a> &nbsp;·&nbsp;
-      <a href="https://github.com/lxmtuu/shopvn-ecommerce-fullstack">Source</a>
+      <h3>ShopVN</h3>
+      <p>Full-stack e-commerce with automated VietQR payment reconciliation.</p>
+      <p><code>Next.js</code> · <code>Express</code> · <code>PostgreSQL</code></p>
+      <p><a href="https://shopvn-demo-seven.vercel.app/">Live demo</a> · <a href="https://github.com/lxmtuu/shopvn-ecommerce-fullstack">Source</a></p>
     </td>
-    <td width="33%" align="center" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/lxmtuu/lakstay">
         <img src="./assets/project-lakstay.jpg" alt="LakStay Đà Lạt — hotel booking" width="100%"/>
       </a>
-      <br/><br/>
-      <b>LakStay Đà Lạt</b>
-      <br/>
-      <sub>Boutique hotel booking — anti-overbooking ledger, VietQR, PDF vouchers</sub>
-      <br/><br/>
-      <sub><code>Node.js</code> <code>Express</code> <code>SQLite</code></sub>
-      <br/><br/>
-      <a href="https://lakstay-demo.vercel.app">Demo</a> &nbsp;·&nbsp;
-      <a href="https://github.com/lxmtuu/lakstay">Source</a>
+      <h3>LakStay Đà Lạt</h3>
+      <p>Boutique hotel booking with an anti-overbooking reservation ledger, VietQR, and PDF vouchers.</p>
+      <p><code>Node.js</code> · <code>Express</code> · <code>SQLite</code></p>
+      <p><a href="https://lakstay-demo.vercel.app/">Live demo</a> · <a href="https://github.com/lxmtuu/lakstay">Source</a></p>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<!-- ── web tier ─────────────────────────────────────────────────────── -->
-<table>
-  <tr>
-    <td colspan="3" align="center">
-      <img src="./assets/divider.png" alt="" width="100%"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/lxmtuu/melody-house-protect">
-        <img src="./assets/project-melody-house.jpg" alt="Melody House — web MIDI piano platform" width="100%"/>
-      </a>
-      <br/><br/>
-      <b>Melody House</b>
-      <br/>
-      <sub>Fullstack web MIDI piano platform with a real-time audio workstation UI</sub>
-      <br/><br/>
-      <sub><code>React</code> <code>Express</code> <code>Prisma</code></sub>
-      <br/><br/>
-      <a href="https://github.com/lxmtuu/melody-house-protect">Source</a>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/lxmtuu/sakura-music">
-        <img src="./assets/project-sakura.jpg" alt="Sakura Music Shop — instrument store" width="100%"/>
-      </a>
-      <br/><br/>
-      <b>Sakura Music Shop</b>
-      <br/>
-      <sub>Instrument store front end — catalogue, filters, cart</sub>
-      <br/><br/>
-      <sub><code>Node.js</code> <code>JavaScript</code> <code>CSS</code></sub>
-      <br/><br/>
-      <a href="https://sakura-music-preview.vercel.app">Demo</a> &nbsp;·&nbsp;
-      <a href="https://github.com/lxmtuu/sakura-music">Source</a>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://github.com/lxmtuu/miku-portfolio">
-        <img src="./assets/project-miku.jpg" alt="miku-portfolio — personal portfolio site" width="100%"/>
-      </a>
-      <br/><br/>
-      <b>miku-portfolio</b>
-      <br/>
-      <sub>Personal portfolio site — hand-built, no framework</sub>
-      <br/><br/>
-      <sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub>
-      <br/><br/>
-      <a href="https://github.com/lxmtuu/miku-portfolio">Source</a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<p align="center">
-  <sub>
-    Also on GitHub:
-    <a href="https://github.com/lxmtuu/KeyFlow-Website">KeyFlow-Website</a> ·
-    <a href="https://github.com/lxmtuu/Anistream">Anistream</a> ·
-    <a href="https://github.com/lxmtuu/BrumeHotel">BrumeHotel</a> ·
-    <a href="https://github.com/lxmtuu/Umaru">Umaru</a> ·
-    <a href="https://github.com/lxmtuu?tab=repositories">13 more →</a>
-  </sub>
-</p>
-
-<br/>
+<p align="center"><sub><b>More projects:</b> <a href="https://github.com/lxmtuu/melody-house-protect">Melody House</a> · <a href="https://github.com/lxmtuu/sakura-music">Sakura Music Shop</a> · <a href="https://github.com/lxmtuu/miku-portfolio">miku-portfolio</a> · <a href="https://github.com/lxmtuu/KeyFlow-Website">KeyFlow Website</a> · <a href="https://github.com/lxmtuu/Anistream">Anistream</a> · <a href="https://github.com/lxmtuu?tab=repositories">All repositories →</a></sub></p>
 
 ## 🛠 Stack
 
@@ -423,21 +321,6 @@ or around making the machine do the boring part.
 
 <br/><br/>
 
-<a href="http://lxmtuu.id.vn/">Website</a> &nbsp;·&nbsp;
-<a href="https://github.com/lxmtuu?tab=repositories">GitHub</a> &nbsp;·&nbsp;
-<a href="https://www.facebook.com/lxmtuu">Facebook</a> &nbsp;·&nbsp;
-<a href="https://x.com/neyu_2004">X</a> &nbsp;·&nbsp;
-<a href="https://www.instagram.com/lx_mtuu/">Instagram</a> &nbsp;·&nbsp;
-<a href="https://www.youtube.com/@eirlys_neyu">YouTube</a>
-
-<br/><br/>
-
 <sub>Open to collaboration — or just want to talk about dev and piano.</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/github/stars/lxmtuu/Forge-Agent?style=social" alt="Forge-Agent stars"/>
-<img src="https://img.shields.io/github/stars/lxmtuu/Mimi?style=social" alt="Mimi stars"/>
-<img src="https://img.shields.io/github/stars/lxmtuu/PianoPath?style=social" alt="KeyFlow stars"/>
 
 </div>
